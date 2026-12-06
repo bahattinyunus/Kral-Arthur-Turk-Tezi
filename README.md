@@ -80,3 +80,7 @@ Bu araştırma deponun ötesinde, yaşayan bir tezdir. Yeni arkeolojik veriler v
 Bu proje, tarihsel hakikatlerin özgürce paylaşılması için **MIT Lisansı** altında korunmaktadır.
 
 > *"Kılıç sadece bir metal parçası değil, bir kültürün yeminidir."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
